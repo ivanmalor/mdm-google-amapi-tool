@@ -1,0 +1,10 @@
+{
+  "apiKey": "YOUR_API_KEY",
+  "clientId": "YOUR_CLIENT_ID",
+  "clientSecret": "YOUR_CLIENT_SECRET",
+  "redirectUri": "YOUR_REDIRECT_URI",
+  "scopes": [
+    "https://www.googleapis.com/auth/androidmanagement"
+  ],
+  "baseUrl": "https://androidmanagement.googleapis.com/v1"
+}

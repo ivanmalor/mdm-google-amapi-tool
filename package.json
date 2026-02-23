@@ -1,0 +1,28 @@
+{
+  "name": "google-amapi-tool",
+  "version": "1.0.0",
+  "description": "A tool to access the Google Android AMAPI for MDM devices, focusing on device and policy endpoints.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "google-auth-library": "^7.0.2"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.4",
+    "ts-node": "^10.4.0",
+    "nodemon": "^2.0.15"
+  },
+  "keywords": [
+    "google",
+    "android",
+    "amapi",
+    "mdm",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
